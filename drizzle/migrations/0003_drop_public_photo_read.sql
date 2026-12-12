@@ -1,1 +1,0 @@
-DROP POLICY IF EXISTS "Anyone views photos of approved houses" ON storage.objects;
